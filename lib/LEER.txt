@@ -1,0 +1,2 @@
+Copia aquí el archivo mysql-connector-j-9.4.0.jar descargado desde MySQL.
+El archivo JAR no se incluye en este ZIP.
